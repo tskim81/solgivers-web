@@ -12,7 +12,15 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" />
-  <link rel="stylesheet" href="./styles.css?v=10" />
+  <link rel="stylesheet" href="./styles.css?v=11" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
 </head>
 <body>
   <header class="navbar">
@@ -74,9 +82,9 @@
         </div>
 
         <div class="hero-3d-frame" aria-label="SolGivers 3D Architectural Mark">
-          <span class="frame-corner-tl">SOLGIVERS // HEX-CORE 3D</span>
-          <div class="hero-3d-canvas" id="hero3dCanvas"></div>
-          <span class="frame-corner-br">INTERACTIVE WEBGL · MOVE CURSOR</span>
+          <span class="frame-corner-tl">SOLGIVERS // BLENDER 3D GLB</span>
+          <div class="hero-3d-canvas" id="hero3dCanvas" style="cursor: grab;"></div>
+          <span class="frame-corner-br">INTERACTIVE WEBGL · DRAG TO ROTATE</span>
         </div>
       </div>
     </section>
@@ -427,7 +435,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="./script.js?v=8"></script>
-  <script type="module" src="./three-scene.js?v=8"></script>
+  <script src="./script.js?v=12"></script>
+  <script type="module" src="./three-scene.js?v=12"></script>
 </body>
 </html>
