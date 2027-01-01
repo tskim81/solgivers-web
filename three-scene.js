@@ -273,8 +273,104 @@ function initContact3D() {
   })();
 }
 
+/* =========================================================
+   4) CORE BUSINESS: 4 Live Rotating 3D Icons (Single Shared WebGL)
+   ========================================================= */
+function initBusinessIcons3D() {
+  const canvases = Array.from(document.querySelectorAll("canvas.cap-3d-icon[data-icon-model]"));
+  if (!canvases.length) return;
+
+  const size = 136;
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+  renderer.setSize(size, size);
+  renderer.setClearColor(0x000000, 0);
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.2;
+
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  const envTex = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+  const scene = new THREE.Scene();
+  scene.environment = envTex;
+  scene.add(new THREE.AmbientLight(0xffffff, 0.7));
+  const key = new THREE.DirectionalLight(0xfffbeb, 2.2);
+  key.position.set(4, 6, 7);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0x6366f1, 1.8);
+  rim.position.set(-5, -3, 4);
+  scene.add(rim);
+
+  const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 50);
+  camera.position.set(0, 0.35, 5.1);
+  camera.lookAt(0, 0, 0);
+
+  const pivot = new THREE.Group();
+  scene.add(pivot);
+
+  const slots = canvases.map((canvas, idx) => {
+    const row = canvas.closest(".cap-row");
+    const slot = {
+      canvas,
+      ctx: canvas.getContext("2d"),
+      name: canvas.getAttribute("data-icon-model"),
+      obj: null,
+      hovered: false,
+      angle: idx * 0.9,
+      speed: 0.75,
+    };
+    if (row) {
+      row.addEventListener("pointerenter", () => { slot.hovered = true; });
+      row.addEventListener("pointerleave", () => { slot.hovered = false; });
+    }
+    return slot;
+  });
+
+  new GLTFLoader().load("./assets/solgivers-icons.glb?v=14", (gltf) => {
+    const root = gltf.scene;
+    slots.forEach((slot) => {
+      const obj = root.getObjectByName(slot.name);
+      if (obj) {
+        obj.traverse((c) => {
+          if (c.isMesh && c.material) c.material.envMapIntensity = 1.4;
+        });
+        obj.visible = false;
+        slot.obj = obj;
+      }
+    });
+    pivot.add(root);
+  });
+
+  const section = document.getElementById("business") || canvases[0];
+  const vis = trackVisibility(section);
+  const clock = new THREE.Clock();
+
+  (function animate() {
+    requestAnimationFrame(animate);
+    if (!vis.visible) return;
+    const dt = Math.min(clock.getDelta(), 0.05);
+    const t = clock.elapsedTime;
+
+    for (const slot of slots) {
+      if (!slot.obj || !slot.ctx) continue;
+      const targetSpeed = slot.hovered ? 2.4 : 0.75;
+      slot.speed += (targetSpeed - slot.speed) * 0.1;
+      slot.angle += dt * slot.speed;
+
+      slot.obj.visible = true;
+      pivot.rotation.y = slot.angle;
+      pivot.rotation.x = 0.25 + Math.sin(t * 1.1 + slot.angle * 0.2) * 0.14;
+
+      renderer.render(scene, camera);
+      slot.ctx.clearRect(0, 0, size, size);
+      slot.ctx.drawImage(renderer.domElement, 0, 0);
+      slot.obj.visible = false;
+    }
+  })();
+}
+
 function bootAll() {
   initHero3D();
+  initBusinessIcons3D();
   initSolutions3D();
   initContact3D();
 }
