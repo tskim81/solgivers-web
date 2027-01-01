@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#0B1120"/>
-  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
-  <path d="M42 20H26C21.58 20 18 23.58 18 28C18 32.42 21.58 36 26 36H38C42.42 36 46 39.58 46 44C46 48.42 42.42 52 38 52H20" stroke="url(#g)" stroke-width="5.5" stroke-linecap="round"/>
-  <circle cx="44" cy="20" r="3.5" fill="#22D3EE"/>
+  <rect width="64" height="64" rx="14" fill="#060B18"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- Official SolGivers Hexagonal Cube Mark -->
+  <polygon points="32,10 51,21 51,43 32,54 13,43 13,21" stroke="url(#sg)" stroke-width="3.2" stroke-linejoin="round"/>
+  <line x1="32" y1="10" x2="32" y2="54" stroke="url(#sg)" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="13" y1="21" x2="51" y2="43" stroke="url(#sg)" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3" fill="#22D3EE"/>
   <defs>
-    <linearGradient id="g" x1="18" y1="20" x2="46" y2="52" gradientUnits="userSpaceOnUse">
+    <linearGradient id="sg" x1="13" y1="10" x2="51" y2="54" gradientUnits="userSpaceOnUse">
       <stop stop-color="#38BDF8"/>
       <stop offset="1" stop-color="#22D3EE"/>
     </linearGradient>

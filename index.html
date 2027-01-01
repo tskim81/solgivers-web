@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>주식회사 솔기버즈 | SOLGIVERS — Enterprise Infrastructure & AI Engineering</title>
-  <meta name="description" content="주식회사 솔기버즈(SOLGIVERS Co., Ltd.) 공식 홈페이지. 공공·엔터프라이즈 IT 인프라 운영, 대용량 DB 아키텍처 및 성능 튜닝, 기업용 AI 에이전트 자동화 솔루션." />
-  <meta property="og:title" content="주식회사 솔기버즈 | SOLGIVERS" />
-  <meta property="og:description" content="미션 크리티컬 인프라와 AI 자동화의 기준, 주식회사 솔기버즈" />
+  <title>주식회사 솔기버즈 | SolGivers — 솔루션을 주는 사람들</title>
+  <meta name="description" content="주식회사 솔기버즈(SolGivers) 공식 홈페이지. 국세청·공공 SI 및 통계·빅데이터 운영, 가명정보 결합키 솔루션, AI 자동화 및 엔터프라이즈 SW 전문 기업." />
+  <meta property="og:title" content="주식회사 솔기버즈 | SolGivers" />
+  <meta property="og:description" content="솔루션을 주는 사람들, 주식회사 솔기버즈 — 공공 SI · 빅데이터 · 결합키 솔루션 · AI SW" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.sgivers.com" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -18,14 +18,16 @@
 
   <header class="navbar">
     <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="SOLGIVERS Home">
+      <a class="brand" href="#top" aria-label="SolGivers Home">
         <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="64" height="64" rx="14" fill="#0B1120"/>
+          <rect width="64" height="64" rx="14" fill="#060B18"/>
           <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="2"/>
-          <path d="M42 20H26C21.58 20 18 23.58 18 28C18 32.42 21.58 36 26 36H38C42.42 36 46 39.58 46 44C46 48.42 42.42 52 38 52H20" stroke="url(#sg-grad)" stroke-width="5.5" stroke-linecap="round"/>
-          <circle cx="44" cy="20" r="3.5" fill="#22D3EE"/>
+          <polygon points="32,10 51,21 51,43 32,54 13,43 13,21" stroke="url(#sg-grad)" stroke-width="3.2" stroke-linejoin="round"/>
+          <line x1="32" y1="10" x2="32" y2="54" stroke="url(#sg-grad)" stroke-width="2.8" stroke-linecap="round"/>
+          <line x1="13" y1="21" x2="51" y2="43" stroke="url(#sg-grad)" stroke-width="2.8" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="3" fill="#22D3EE"/>
           <defs>
-            <linearGradient id="sg-grad" x1="18" y1="20" x2="46" y2="52" gradientUnits="userSpaceOnUse">
+            <linearGradient id="sg-grad" x1="13" y1="10" x2="51" y2="54" gradientUnits="userSpaceOnUse">
               <stop stop-color="#38BDF8"/>
               <stop offset="1" stop-color="#22D3EE"/>
             </linearGradient>
@@ -33,20 +35,20 @@
         </svg>
         <div class="brand-text">
           <span class="brand-en">SOLGIVERS</span>
-          <span class="brand-ko">주식회사 솔기버즈</span>
+          <span class="brand-ko" data-i18n="brand_sub">솔루션을 주는 사람들</span>
         </div>
       </a>
 
       <ul class="nav-links" id="navLinks">
         <li><a href="#business" data-i18n="nav_business">사업 영역</a></li>
         <li><a href="#solutions" data-i18n="nav_solutions">솔루션</a></li>
-        <li><a href="#strength" data-i18n="nav_strength">핵심 역량</a></li>
-        <li><a href="#company" data-i18n="nav_company">기업 정보</a></li>
+        <li><a href="#history" data-i18n="nav_history">연혁·실적</a></li>
+        <li><a href="#location" data-i18n="nav_location">오시는 길</a></li>
       </ul>
 
       <div class="nav-actions">
         <button class="lang-btn" id="langToggle" type="button" aria-label="Switch Language">EN</button>
-        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#company" data-i18n="nav_contact">문의하기</a>
+        <a class="btn btn-primary btn-sm nav-cta-desktop" href="#contact" data-i18n="nav_contact">문의하기</a>
         <button class="menu-btn" id="menuBtn" type="button" aria-label="Open Menu">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
             <line x1="3" y1="6" x2="21" y2="6"/>
@@ -59,124 +61,107 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Hero with Live Three.js 3D Stage -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">
             <span class="pulse-dot"></span>
-            <span data-i18n="hero_eyebrow">ENTERPRISE INFRASTRUCTURE & AI ENGINEERING</span>
+            <span data-i18n="hero_eyebrow">IT SOLUTION &amp; AI INFRASTRUCTURE · SOLGIVERS</span>
           </div>
           <h1>
-            <span data-i18n="hero_title_1">미션 크리티컬 인프라와</span><br />
-            <span class="gradient-text" data-i18n="hero_title_2">AI 자동화의 기준, 솔기버즈</span>
+            <span data-i18n="hero_title_1">솔루션을 주는 사람들,</span><br />
+            <span class="gradient-text" data-i18n="hero_title_2">주식회사 솔기버즈</span>
           </h1>
           <p class="hero-desc" data-i18n="hero_desc">
-            주식회사 솔기버즈는 대규모 공공·엔터프라이즈 DB 아키텍처 운영 및 성능 튜닝부터 기업 맞춤형 AI 에이전트·업무 자동화 솔루션까지, 멈추지 않는 시스템과 실질적인 기술 혁신을 설계합니다.
+            국세청·국가정보자원관리원 등 대규모 공공 SI·통계·빅데이터 운영부터 가명정보 결합키 솔루션, AI 자동화 및 엔터프라이즈 SW까지 고객의 눈높이에 맞춘 최적의 IT 솔루션을 제공합니다.
           </p>
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#company" data-i18n="hero_cta_1">프로젝트 문의하기</a>
+            <a class="btn btn-primary" href="#contact" data-i18n="hero_cta_1">프로젝트 문의하기</a>
             <a class="btn btn-secondary" href="#business" data-i18n="hero_cta_2">사업 영역 살펴보기</a>
           </div>
           <div class="hero-trust">
-            <span><strong data-i18n="trust_1_k">공공·대규모 SI</strong> · <span data-i18n="trust_1_v">핵심 정보시스템 운영</span></span>
-            <span><strong data-i18n="trust_2_k">DB 엔지니어링</strong> · <span data-i18n="trust_2_v">성능 진단 및 튜닝</span></span>
-            <span><strong data-i18n="trust_3_k">AI 자동화</strong> · <span data-i18n="trust_3_v">멀티 에이전트 구축</span></span>
+            <span><strong data-i18n="trust_1_k">B2G · B2B 전문</strong> · <span data-i18n="trust_1_v">국세청·공공 핵심시스템 운영</span></span>
+            <span><strong data-i18n="trust_2_k">결합키 · 보안 SW</strong> · <span data-i18n="trust_2_v">가명정보 안전 결합 인프라</span></span>
+            <span><strong data-i18n="trust_3_k">AI · 자동화 SW</strong> · <span data-i18n="trust_3_v">맞춤형 에이전트·웹 개발</span></span>
           </div>
         </div>
 
-        <aside class="hero-panel" aria-label="Solgivers Engineering Overview">
-          <div class="panel-header">
-            <span class="panel-title" data-i18n="panel_title">SOLGIVERS ENGINEERING CORE</span>
-            <span class="status-pill" data-i18n="panel_status">OPERATIONAL</span>
+        <aside class="hero-3d-wrap" aria-label="SolGivers 3D Interactive Core">
+          <div class="hero-3d-hud-top">
+            <span class="hud-label" data-i18n="hud_label">SOLGIVERS 3D CORE · INTERACTIVE</span>
+            <span class="status-pill" data-i18n="hud_status">LIVE WEBGL</span>
           </div>
-          <div class="metric-grid">
-            <div class="metric-box">
-              <div class="metric-val cyan" data-i18n="m1_val">99.99%</div>
-              <div class="metric-label" data-i18n="m1_lbl">미션 크리티컬 가용성 지향</div>
+          <div class="hero-3d-canvas" id="hero3dCanvas"></div>
+          <div class="hero-3d-hud-bottom">
+            <div class="hud-chip">
+              <div class="hud-chip-v" data-i18n="hud_1_v">2023.09</div>
+              <div class="hud-chip-k" data-i18n="hud_1_k">㈜솔기버즈 설립</div>
             </div>
-            <div class="metric-box">
-              <div class="metric-val" data-i18n="m2_val">24/7</div>
-              <div class="metric-label" data-i18n="m2_lbl">장애 예방·모니터링 체계</div>
+            <div class="hud-chip">
+              <div class="hud-chip-v" data-i18n="hud_2_v">B2G · B2B</div>
+              <div class="hud-chip-k" data-i18n="hud_2_k">공공·기업 맞춤 수행</div>
             </div>
-            <div class="metric-box">
-              <div class="metric-val" data-i18n="m3_val">Public &amp; B2B</div>
-              <div class="metric-label" data-i18n="m3_lbl">공공·엔터프라이즈 수행</div>
-            </div>
-            <div class="metric-box">
-              <div class="metric-val cyan" data-i18n="m4_val">AI-Native</div>
-              <div class="metric-label" data-i18n="m4_lbl">지능형 업무 자동화 R&amp;D</div>
-            </div>
-          </div>
-          <div class="stack-list">
-            <div class="stack-row">
-              <span data-i18n="s1_k">Database &amp; Infra</span>
-              <span class="stack-tag" data-i18n="s1_v">Oracle · PostgreSQL · High Availability</span>
-            </div>
-            <div class="stack-row">
-              <span data-i18n="s2_k">AI &amp; Automation</span>
-              <span class="stack-tag" data-i18n="s2_v">LLM Agents · Document OCR · RPA</span>
-            </div>
-            <div class="stack-row">
-              <span data-i18n="s3_k">Data Linkage &amp; Security</span>
-              <span class="stack-tag" data-i18n="s3_v">Linkage Key · Pseudonymization · KISA/Privacy</span>
+            <div class="hud-chip">
+              <div class="hud-chip-v" data-i18n="hud_3_v">AI + Security</div>
+              <div class="hud-chip-k" data-i18n="hud_3_k">결합키·AI 솔루션</div>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Business -->
+    <!-- Core Business -->
     <section class="block" id="business">
       <div class="container">
         <div class="section-head reveal">
           <div class="section-kicker" data-i18n="biz_kicker">CORE BUSINESS</div>
           <h2 data-i18n="biz_title">현장에서 검증된 4대 핵심 사업 영역</h2>
-          <p data-i18n="biz_desc">안정성이 최우선인 공공·금융급 인프라 운영 역량 위에 최신 AI 엔지니어링을 결합합니다.</p>
+          <p data-i18n="biz_desc">안정성이 최우선인 공공·금융급 인프라 운영 역량 위에 가명정보 결합키 보안과 AI 엔지니어링을 결합합니다.</p>
         </div>
 
         <div class="cards-2">
           <article class="card reveal">
-            <span class="card-num">01 / ENTERPRISE SI</span>
+            <span class="card-num">01 / B2G · B2B ENTERPRISE SI</span>
             <h3 data-i18n="b1_title">공공·엔터프라이즈 SI 및 시스템 운영</h3>
-            <p data-i18n="b1_desc">대규모 국가 정보시스템 및 기업 핵심 업무 시스템의 안정적 운영, 유지관리, 고도화 사업을 수행합니다.</p>
+            <p data-i18n="b1_desc">국세청 국세통계·빅데이터, 국가정보자원관리원 등 대규모 공공기관 및 기업 핵심 업무 시스템의 안정적 운영과 유지관리를 수행합니다.</p>
             <div class="tag-row">
-              <span class="tag">Public Infrastructure</span>
-              <span class="tag">ITO / SM</span>
-              <span class="tag">High Availability</span>
+              <span class="tag">국세청 SI/SM</span>
+              <span class="tag">공공 인프라</span>
+              <span class="tag">레거시 현대화</span>
             </div>
           </article>
 
           <article class="card reveal">
-            <span class="card-num">02 / DATABASE ENGINEERING</span>
-            <h3 data-i18n="b2_title">DB 아키텍처 설계 및 성능 튜닝</h3>
-            <p data-i18n="b2_desc">대용량 데이터베이스 병목 진단, SQL 튜닝, 무중단 마이그레이션 및 사전 장애 예방 체계를 구축합니다.</p>
+            <span class="card-num">02 / DATABASE &amp; BIG DATA</span>
+            <h3 data-i18n="b2_title">DB 아키텍처 설계 및 통계·빅데이터</h3>
+            <p data-i18n="b2_desc">대용량 데이터베이스 성능 진단, SQL 튜닝, 통계·빅데이터 처리 플랫폼 구축 및 무중단 마이그레이션을 지원합니다.</p>
             <div class="tag-row">
-              <span class="tag">SQL Optimization</span>
-              <span class="tag">Migration</span>
-              <span class="tag">Diagnostics</span>
+              <span class="tag">SQL 튜닝</span>
+              <span class="tag">정부 통계·빅데이터</span>
+              <span class="tag">클라우드(AWS/Azure/GCP)</span>
             </div>
           </article>
 
           <article class="card reveal">
-            <span class="card-num">03 / AI AGENT &amp; AUTOMATION</span>
-            <h3 data-i18n="b3_title">기업용 AI 에이전트 &amp; 업무 자동화</h3>
-            <p data-i18n="b3_desc">세무·문서 판독(OCR), 메신저 원격 제어, 사내 지식 파이프라인 등 현업에 즉시 투입되는 AI 에이전트를 개발합니다.</p>
+            <span class="card-num">03 / AI &amp; AUTOMATION SW</span>
+            <h3 data-i18n="b3_title">AI 에이전트 · 웹 &amp; 업무 자동화 SW</h3>
+            <p data-i18n="b3_desc">AI 모델 통합, 문서 OCR, 이커머스 자동화, React/Next.js 기반 모던 웹 애플리케이션 및 반복 업무 자동화 솔루션을 개발합니다.</p>
             <div class="tag-row">
-              <span class="tag">Multi-Agent</span>
-              <span class="tag">Document OCR</span>
-              <span class="tag">Workflow Automation</span>
+              <span class="tag">AI/LLM 솔루션</span>
+              <span class="tag">이커머스 자동화</span>
+              <span class="tag">모던 웹/백엔드</span>
             </div>
           </article>
 
           <article class="card reveal">
             <span class="card-num">04 / LINKAGE KEY SOLUTION</span>
-            <h3 data-i18n="b4_title">가명정보 결합키 솔루션 구축</h3>
-            <p data-i18n="b4_desc">개인정보보호법 기준에 맞춘 안전한 결합키 생성·암호화, 일련번호 매핑 및 데이터전문기관·결합키관리기관 연계 결합 인프라를 제공합니다.</p>
+            <h3 data-i18n="b4_title">가명정보 결합키 솔루션 및 공공 보안 SW</h3>
+            <p data-i18n="b4_desc">개인정보보호법 기준에 맞춘 안전한 결합키 생성·암호화, 일련번호 매핑 및 데이터전문기관·결합키관리기관 연계 결합 인프라를 구축합니다.</p>
             <div class="tag-row">
-              <span class="tag">Linkage Key</span>
-              <span class="tag">Pseudonymization</span>
-              <span class="tag">Data Security</span>
+              <span class="tag">결합키 생성·암호화</span>
+              <span class="tag">가명정보 결합</span>
+              <span class="tag">공공 보안 SW</span>
             </div>
           </article>
         </div>
@@ -187,9 +172,9 @@
     <section class="block" id="solutions">
       <div class="container">
         <div class="section-head reveal">
-          <div class="section-kicker" data-i18n="sol_kicker">FEATURED SOLUTIONS</div>
-          <h2 data-i18n="sol_title">솔기버즈 자체 솔루션 및 기술 라인업</h2>
-          <p data-i18n="sol_desc">실제 현업의 병목을 해결하기 위해 직접 설계하고 운영하는 소프트웨어·인프라 솔루션입니다.</p>
+          <div class="section-kicker" data-i18n="sol_kicker">FEATURED SOLUTIONS &amp; SERVICES</div>
+          <h2 data-i18n="sol_title">솔기버즈 핵심 솔루션 및 제공 서비스</h2>
+          <p data-i18n="sol_desc">웹 개발, 자동화, 보안 SW부터 클라우드·제조 계측 제어까지 폭넓은 기술 스택으로 해결합니다.</p>
         </div>
 
         <div class="cards-3">
@@ -205,7 +190,7 @@
             <p data-i18n="sol1_desc">이종 기관 간 안전한 가명정보 결합을 위해 표준 알고리즘 기반 결합키 생성·암호화, Salt 관리, 결합키관리기관 전송까지 원스톱으로 지원하는 보안 솔루션입니다.</p>
             <div class="tag-row">
               <span class="tag">가명정보 결합</span>
-              <span class="tag">결합키 생성·관리</span>
+              <span class="tag">결합키 관리</span>
             </div>
           </article>
 
@@ -217,11 +202,11 @@
                 <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
               </svg>
             </div>
-            <h3 data-i18n="sol2_title">DB Performance Intelligence</h3>
-            <p data-i18n="sol2_desc">대용량 트랜잭션 환경의 슬로우 쿼리 탐지, 실행계획 분석 및 자동화 리포팅을 지원하는 DB 성능 진단 어플라이언스 기술입니다.</p>
+            <h3 data-i18n="sol2_title">DB Performance &amp; 빅데이터 운영</h3>
+            <p data-i18n="sol2_desc">대용량 트랜잭션 환경의 슬로우 쿼리 탐지, 실행계획 분석, 정부 통계·빅데이터 시스템 구축 및 상시 운영 기술지원을 제공합니다.</p>
             <div class="tag-row">
               <span class="tag">Query Tuning</span>
-              <span class="tag">Observability</span>
+              <span class="tag">Public Big Data</span>
             </div>
           </article>
 
@@ -235,96 +220,163 @@
                 <line x1="16" y1="16" x2="16" y2="16"/>
               </svg>
             </div>
-            <h3 data-i18n="sol3_title">Enterprise AI Agent Suite</h3>
-            <p data-i18n="sol3_desc">메신저·브라우저·로컬 시스템을 안전하게 연동해 문서 분석, 정산·세무 보조, 반복 운영 업무를 자동화하는 AI 비서 플랫폼입니다.</p>
+            <h3 data-i18n="sol3_title">Enterprise AI &amp; 자동화 SW</h3>
+            <p data-i18n="sol3_desc">AI 투자·이커머스 자동화, 문서 판독, 메신저·브라우저 연동형 AI 비서 및 기업 맞춤형 웹/백엔드 시스템을 개발합니다.</p>
             <div class="tag-row">
-              <span class="tag">LLM Tool Calling</span>
-              <span class="tag">Secure Guardrails</span>
+              <span class="tag">AI Agent</span>
+              <span class="tag">Full-Stack Web</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Strengths -->
-    <section class="block" id="strength">
+    <!-- History & Projects -->
+    <section class="block" id="history">
       <div class="container">
         <div class="section-head reveal">
-          <div class="section-kicker" data-i18n="why_kicker">WHY SOLGIVERS</div>
-          <h2 data-i18n="why_title">신뢰할 수 있는 기술 파트너의 3가지 원칙</h2>
+          <div class="section-kicker" data-i18n="hist_kicker">HISTORY &amp; TRACK RECORD</div>
+          <h2 data-i18n="hist_title">회사 연혁 및 주요 프로젝트 실적</h2>
+          <p data-i18n="hist_desc">2023년 설립 이래 국세청 핵심 시스템 운영과 자체 솔루션 개발로 지속적인 성장을 이어가고 있습니다.</p>
         </div>
 
-        <div class="pillars">
-          <div class="pillar reveal">
-            <h4 data-i18n="p1_title">검증된 대규모 현장 경험</h4>
-            <p data-i18n="p1_desc">단 한 순간도 멈출 수 없는 공공 핵심 시스템과 대용량 DB 환경에서 다져진 실전 트러블슈팅 역량을 보유하고 있습니다.</p>
+        <div class="timeline">
+          <div class="time-card reveal">
+            <span class="time-period">2023.09</span>
+            <h3>회사 설립</h3>
+            <ul class="feature-list">
+              <li>주식회사 솔기버즈(SolGivers) 법인 설립</li>
+              <li>공공 SI 및 엔터프라이즈 SW 사업 개시</li>
+            </ul>
           </div>
-          <div class="pillar reveal">
-            <h4 data-i18n="p2_title">Security-First 아키텍처</h4>
-            <p data-i18n="p2_desc">민감한 인증·금융·업무 데이터에 대해 최소 권한과 인간 승인 가드레일을 기본 설계로 적용합니다.</p>
+
+          <div class="time-card reveal">
+            <span class="time-period">2024.01 ~ 2024.12</span>
+            <h3>공공 핵심 사업 확장</h3>
+            <ul class="feature-list">
+              <li>국세청 국세통계시스템 운영 및 유지관리 참여</li>
+              <li>국세청 빅데이터 운영 및 유지관리 참여</li>
+            </ul>
           </div>
-          <div class="pillar reveal">
-            <h4 data-i18n="p3_title">End-to-End 책임 수행</h4>
-            <p data-i18n="p3_desc">컨설팅과 설계에서 끝나지 않고 개발, 배포, 성능 검증, 장기 운영까지 일관된 품질로 책임집니다.</p>
+
+          <div class="time-card reveal">
+            <span class="time-period">2025.01 ~ 현재</span>
+            <h3>솔루션 고도화 및 지속 성장</h3>
+            <ul class="feature-list">
+              <li>국세청 통계·빅데이터 및 엔티스(NTIS) 운영 참여</li>
+              <li>전자 계측 및 제어 SW 개발 완료</li>
+              <li>가명정보 결합키·공공 보안 SW 및 AI·이커머스 자동화 고도화</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Leadership -->
+        <div class="section-head reveal" style="margin-top: 56px; margin-bottom: 24px;">
+          <div class="section-kicker" data-i18n="team_kicker">LEADERSHIP</div>
+          <h2 data-i18n="team_title">경영진</h2>
+        </div>
+
+        <div class="team-grid">
+          <div class="team-card reveal">
+            <div class="avatar">TS</div>
+            <div>
+              <h3 style="font-size: 1.15rem;">김태선</h3>
+              <p style="color: var(--cyan); font-size: 0.86rem; font-weight: 600;">CEO · 대표이사</p>
+              <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">공공 SI · DB 아키텍처 · AI 솔루션 총괄</p>
+            </div>
+          </div>
+
+          <div class="team-card reveal">
+            <div class="avatar">SW</div>
+            <div>
+              <h3 style="font-size: 1.15rem;">이상우</h3>
+              <p style="color: var(--cyan); font-size: 0.86rem; font-weight: 600;">Department Head · 개발팀장</p>
+              <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 4px;">엔터프라이즈 SW · 보안/결합키 개발 리드</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Company & Contact -->
-    <section class="block" id="company">
+    <!-- Location & Contact -->
+    <section class="block" id="location">
       <div class="container">
         <div class="section-head reveal">
-          <div class="section-kicker" data-i18n="comp_kicker">COMPANY &amp; CONTACT</div>
-          <h2 data-i18n="comp_title">기업 정보 및 프로젝트 문의</h2>
-          <p data-i18n="comp_desc">공공·기업 SI 협업, DB 성능 컨설팅, AI 자동화 도입 문의를 언제든 환영합니다.</p>
+          <div class="section-kicker" data-i18n="loc_kicker">LOCATION &amp; CONTACT</div>
+          <h2 data-i18n="loc_title">오시는 길 및 프로젝트 문의</h2>
+          <p data-i18n="loc_desc">새로운 프로젝트나 협업 기회에 대해 언제든지 편하게 연락해 주세요. 24시간 이내 빠르게 회신드립니다.</p>
         </div>
 
-        <div class="contact-grid">
-          <div class="info-card reveal">
-            <h3 data-i18n="info_head">법인 기본 정보</h3>
-            <table class="info-table">
-              <tr>
-                <th data-i18n="t_name_k">법인명</th>
-                <td data-i18n="t_name_v">주식회사 솔기버즈 (SOLGIVERS Co., Ltd.)</td>
-              </tr>
-              <tr>
-                <th data-i18n="t_ceo_k">대표이사</th>
-                <td data-i18n="t_ceo_v">김태선</td>
-              </tr>
-              <tr>
-                <th data-i18n="t_biz_k">사업자등록번호</th>
-                <td data-i18n="t_biz_v">694-88-02849</td>
-              </tr>
-              <tr>
-                <th data-i18n="t_field_k">주요 사업</th>
-                <td data-i18n="t_field_v">공공·기업 IT 시스템 운영, DB 튜닝, AI 솔루션 개발</td>
-              </tr>
-              <tr>
-                <th data-i18n="t_web_k">공식 웹사이트</th>
-                <td>https://www.sgivers.com</td>
-              </tr>
-            </table>
+        <div class="two-col" id="contact">
+          <div style="display: flex; flex-direction: column; gap: 20px;">
+            <div class="info-card reveal">
+              <h3>기업 정보 및 오시는 길</h3>
+              <table class="info-table">
+                <tr>
+                  <th>법인명</th>
+                  <td>주식회사 솔기버즈 (SolGivers)</td>
+                </tr>
+                <tr>
+                  <th>대표이사</th>
+                  <td>김태선</td>
+                </tr>
+                <tr>
+                  <th>사업자번호</th>
+                  <td>694-88-02849</td>
+                </tr>
+                <tr>
+                  <th>주소</th>
+                  <td>
+                    세종특별자치시 한누리대로 245, 807호 (우 30127)<br />
+                    <span style="font-size: 0.82rem; color: var(--text-muted); font-weight: 400;">지번: 세종특별자치시 나성동 747</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th>연락처</th>
+                  <td>
+                    T. 044-865-9022<br />
+                    <span style="font-size: 0.84rem; color: var(--text-muted); font-weight: 500;">M. 010-7794-3070 · 010-4493-0666</span>
+                  </td>
+                </tr>
+                <tr>
+                  <th>운영시간</th>
+                  <td>평일 09:00 - 18:00 (주말·공휴일 휴무)</td>
+                </tr>
+              </table>
+
+              <div class="email-box">
+                <span class="email-addr">tskim81@sgivers.com</span>
+                <button class="copy-btn" id="copyEmailBtn" type="button" data-i18n="copy_btn">이메일 복사</button>
+              </div>
+            </div>
+
+            <div class="map-frame reveal">
+              <img src="./assets/company-map.png" alt="주식회사 솔기버즈 오시는 길 (세종특별자치시 한누리대로 245)" />
+            </div>
           </div>
 
-          <div class="cta-card reveal">
-            <div>
-              <h3 data-i18n="cta_title">새로운 프로젝트나 기술 협업이 필요하신가요?</h3>
-              <p style="color: var(--text-muted); margin-top: 10px;" data-i18n="cta_desc">
-                아래 공식 이메일로 간단한 요구사항을 보내주시면, 담당 대표가 직접 검토 후 빠르게 회신드립니다.
-              </p>
-            </div>
-
-            <div class="email-box">
-              <span class="email-addr">tskim81@sgivers.com</span>
-              <button class="copy-btn" id="copyEmailBtn" type="button" data-i18n="copy_btn">이메일 복사</button>
-            </div>
-
-            <div>
-              <a class="btn btn-primary" style="width: 100%;" href="mailto:tskim81@sgivers.com?subject=%5B%EC%86%94%EA%B8%B0%EB%B2%84%EC%A6%88%5D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%B0%8F%20%EA%B8%B0%EC%88%A0%20%ED%98%91%EC%97%85%20%EB%AC%B8%EC%9D%98" data-i18n="send_mail">
-                이메일 바로 보내기
-              </a>
-            </div>
+          <div class="form-card reveal">
+            <h3 style="font-size: 1.25rem; margin-bottom: 8px;">프로젝트 문의하기</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 22px;">
+              무료 초기 상담을 통해 귀사의 요구사항을 파악하고 최적의 솔루션을 제안해 드립니다.
+            </p>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="cfName">성함 *</label>
+                <input type="text" id="cfName" placeholder="홍길동" maxlength="100" required />
+              </div>
+              <div class="form-group">
+                <label for="cfEmail">이메일 *</label>
+                <input type="email" id="cfEmail" placeholder="example@company.com" maxlength="255" required />
+              </div>
+              <div class="form-group">
+                <label for="cfMessage">문의 내용 *</label>
+                <textarea id="cfMessage" rows="6" placeholder="프로젝트 내용, 일정, 기술 협업 문의 등을 편하게 남겨주세요." maxlength="1000" required></textarea>
+              </div>
+              <button class="btn btn-primary" id="cfSubmit" type="submit" style="width: 100%;" data-i18n="submit_btn">
+                함께 일해요 (문의 전송)
+              </button>
+            </form>
           </div>
         </div>
       </div>
@@ -334,16 +386,18 @@
   <footer>
     <div class="container footer-inner">
       <div class="footer-meta">
-        <span><strong>주식회사 솔기버즈</strong></span>
+        <span><strong>주식회사 솔기버즈 (SolGivers)</strong></span>
         <span>대표이사 김태선</span>
         <span>사업자등록번호 694-88-02849</span>
-        <span>tskim81@sgivers.com</span>
+        <span>세종특별자치시 한누리대로 245, 807호</span>
+        <span>T. 044-865-9022</span>
       </div>
-      <div>© 2027 SOLGIVERS Co., Ltd. All rights reserved.</div>
+      <div>© 2027 SolGivers Co., Ltd. All rights reserved.</div>
     </div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="./script.js"></script>
+  <script type="module" src="./three-scene.js"></script>
 </body>
 </html>
