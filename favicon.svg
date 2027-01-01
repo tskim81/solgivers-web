@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="14" fill="#060B18"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="2"/>
-  <!-- Official SolGivers Hexagonal Cube Mark -->
-  <polygon points="32,10 51,21 51,43 32,54 13,43 13,21" stroke="url(#sg)" stroke-width="3.2" stroke-linejoin="round"/>
-  <line x1="32" y1="10" x2="32" y2="54" stroke="url(#sg)" stroke-width="2.8" stroke-linecap="round"/>
-  <line x1="13" y1="21" x2="51" y2="43" stroke="url(#sg)" stroke-width="2.8" stroke-linecap="round"/>
-  <circle cx="32" cy="32" r="3" fill="#22D3EE"/>
-  <defs>
-    <linearGradient id="sg" x1="13" y1="10" x2="51" y2="54" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="22" fill="#07090F"/>
+  <!-- Exact SolGivers Official Geometric Hexagon Mark -->
+  <!-- Top chevron (left-top -> top -> right-top) -->
+  <path d="M21 33 L50 16 L79 33" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom chevron (left-bottom -> bottom -> right-bottom) -->
+  <path d="M21 67 L50 84 L79 67" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Detached left & right vertical strokes with intentional top/bottom gaps -->
+  <line x1="21" y1="39.5" x2="21" y2="60.5" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round"/>
+  <line x1="79" y1="39.5" x2="79" y2="60.5" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- Center vertical axis (top -> bottom) -->
+  <line x1="50" y1="16" x2="50" y2="84" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- Diagonal axis (left-top -> right-bottom) -->
+  <line x1="21" y1="33" x2="79" y2="67" stroke="#38BDF8" stroke-width="3.4" stroke-linecap="round"/>
 </svg>
