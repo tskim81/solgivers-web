@@ -376,8 +376,9 @@ section.gray-sec {
   font-size: clamp(1.9rem, 3.2vw, 2.75rem);
   font-weight: 800;
   letter-spacing: -0.035em;
-  line-height: 1.18;
+  line-height: 1.22;
   color: var(--ink);
+  word-break: keep-all;
 }
 
 .sec-header p {
@@ -393,13 +394,32 @@ section.gray-sec {
 
 .cap-row {
   display: grid;
-  grid-template-columns: 90px 1fr 1.35fr 210px;
-  gap: 28px;
-  padding: 34px 0;
+  grid-template-columns: 112px 1fr 1.3fr 205px;
+  gap: 24px;
+  padding: 32px 0;
   border-bottom: 1px solid var(--line);
-  align-items: start;
+  align-items: center;
   transition: background 0.2s ease, padding-left 0.2s ease;
   position: relative;
+}
+
+.cap-lead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cap-3d-icon {
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 14px rgba(15, 23, 42, 0.14));
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  flex-shrink: 0;
+}
+
+.cap-row:hover .cap-3d-icon {
+  transform: translateY(-5px) scale(1.1) rotate(-4deg);
 }
 
 .cap-row::before {
@@ -580,6 +600,82 @@ section.dark-sec::before {
   font-family: var(--mono);
   font-size: 1.1rem;
   opacity: 0.8;
+}
+
+/* Dark Solutions 3D Interactive Showcase Stage */
+.sol-3d-stage {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 28px;
+  align-items: center;
+  border: 1px solid var(--line-dark);
+  border-radius: 16px;
+  background: radial-gradient(circle at 75% 50%, rgba(99, 102, 241, 0.14), rgba(20, 19, 17, 0.92) 68%);
+  padding: 28px 34px;
+  margin-bottom: 24px;
+}
+
+.sol-3d-canvas {
+  width: 100%;
+  height: 290px;
+  cursor: grab;
+  display: block;
+}
+
+.sol-3d-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sol-tab-btn {
+  text-align: left;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--line-dark);
+  border-radius: 10px;
+  padding: 15px 18px;
+  color: var(--dark-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sol-tab-btn:hover,
+.sol-tab-btn.active {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(129, 140, 248, 0.65);
+  color: var(--white);
+}
+
+.sol-tab-btn .st-num {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  color: var(--cyan);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.sol-tab-btn strong {
+  font-size: 1rem;
+  color: var(--white);
+  display: block;
+}
+
+/* Contact Form 3D Header */
+.form-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.contact-3d-canvas {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: radial-gradient(circle at 50% 50%, rgba(67, 56, 202, 0.09), rgba(243, 239, 232, 0.65) 75%);
+  border: 1px solid var(--line);
 }
 
 /* Dark Solutions 3-col hairline grid */
@@ -1189,6 +1285,7 @@ html[data-theme="palantir-dark"] .brand-diag {
     padding: 4px 0;
   }
   .dark-grid-3,
+  .sol-3d-stage,
   .history-grid,
   .team-row {
     grid-template-columns: 1fr;

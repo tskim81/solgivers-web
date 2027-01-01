@@ -12,7 +12,7 @@
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" />
-  <link rel="stylesheet" href="./styles.css?v=11" />
+  <link rel="stylesheet" href="./styles.css?v=13" />
   <script type="importmap">
     {
       "imports": {
@@ -132,7 +132,10 @@
 
         <div class="cap-list">
           <article class="cap-row reveal">
-            <div class="cap-num">01</div>
+            <div class="cap-lead">
+              <div class="cap-num">01</div>
+              <img class="cap-3d-icon" src="./assets/icon-ai.png" alt="AI Automation 3D Icon" loading="lazy" />
+            </div>
             <h3 class="cap-title" data-i18n="b1_title">AI 프로그램 및 SNS·비즈니스 자동화</h3>
             <p class="cap-desc" data-i18n="b1_desc">생성형 AI 에이전트, 유튜브·인스타그램·쓰레드 등 SNS 콘텐츠 및 채널 운영 자동화, 이커머스·세무·문서 OCR 자동화 파이프라인을 개발합니다.</p>
             <div class="cap-tags">
@@ -143,7 +146,10 @@
           </article>
 
           <article class="cap-row reveal">
-            <div class="cap-num">02</div>
+            <div class="cap-lead">
+              <div class="cap-num">02</div>
+              <img class="cap-3d-icon" src="./assets/icon-si.png" alt="Enterprise SI 3D Icon" loading="lazy" />
+            </div>
             <h3 class="cap-title" data-i18n="b2_title">공공·엔터프라이즈 SI 및 시스템 운영</h3>
             <p class="cap-desc" data-i18n="b2_desc">국세청 국세통계·빅데이터, 국가정보자원관리원 등 대규모 공공기관 및 기업 핵심 업무 시스템의 안정적 운영과 유지관리를 수행합니다.</p>
             <div class="cap-tags">
@@ -154,7 +160,10 @@
           </article>
 
           <article class="cap-row reveal">
-            <div class="cap-num">03</div>
+            <div class="cap-lead">
+              <div class="cap-num">03</div>
+              <img class="cap-3d-icon" src="./assets/icon-db.png" alt="Database Big Data 3D Icon" loading="lazy" />
+            </div>
             <h3 class="cap-title" data-i18n="b3_title">DB 아키텍처 설계 및 통계·빅데이터</h3>
             <p class="cap-desc" data-i18n="b3_desc">대용량 데이터베이스 성능 진단, SQL 튜닝, 통계·빅데이터 처리 플랫폼 구축 및 클라우드 마이그레이션을 지원합니다.</p>
             <div class="cap-tags">
@@ -165,7 +174,10 @@
           </article>
 
           <article class="cap-row reveal">
-            <div class="cap-num">04</div>
+            <div class="cap-lead">
+              <div class="cap-num">04</div>
+              <img class="cap-3d-icon" src="./assets/icon-key.png" alt="Linkage Key Security 3D Icon" loading="lazy" />
+            </div>
             <h3 class="cap-title" data-i18n="b4_title">가명정보 결합키 솔루션 및 공공 보안 SW</h3>
             <p class="cap-desc" data-i18n="b4_desc">개인정보보호법 기준에 맞춘 안전한 결합키 생성·암호화, 일련번호 매핑 및 데이터전문기관·결합키관리기관 연계 결합 인프라를 구축합니다.</p>
             <div class="cap-tags">
@@ -189,6 +201,25 @@
           <p data-i18n="sol_desc">
             반복 업무와 콘텐츠 운영을 혁신하는 AI 자동화 프로그램, 대용량 DB·빅데이터 운영, 안전한 가명정보 결합키 솔루션을 직접 설계합니다.
           </p>
+        </div>
+
+        <!-- Interactive Blender 3D Solutions Showcase -->
+        <div class="sol-3d-stage reveal">
+          <div class="sol-3d-tabs" role="tablist" aria-label="3D Solution Models">
+            <button class="sol-tab-btn active" data-sol-model="Model_AI" type="button">
+              <span class="st-num">01 / BLENDER 3D · AI CORE</span>
+              <strong>AI 프로그램 &amp; SNS·업무 자동화</strong>
+            </button>
+            <button class="sol-tab-btn" data-sol-model="Model_DB" type="button">
+              <span class="st-num">02 / BLENDER 3D · DATA ENGINE</span>
+              <strong>DB Performance &amp; 공공 빅데이터</strong>
+            </button>
+            <button class="sol-tab-btn" data-sol-model="Model_Key" type="button">
+              <span class="st-num">03 / BLENDER 3D · PRIVACY KEY</span>
+              <strong>SolGivers 결합키 솔루션</strong>
+            </button>
+          </div>
+          <div class="sol-3d-canvas" id="solutions3dCanvas" aria-label="Interactive Blender 3D Solution Viewer"></div>
         </div>
 
         <!-- 3 Solutions Hairline Grid (AI & SNS Automation First!) -->
@@ -394,10 +425,15 @@
           </div>
 
           <div class="form-panel reveal">
-            <h3 style="font-size: 1.25rem; margin-bottom: 6px;">프로젝트 문의하기</h3>
-            <p style="color: var(--ink-muted); font-size: 0.9rem; margin-bottom: 24px;">
-              무료 초기 상담을 통해 귀사의 요구사항을 파악하고 최적의 솔루션을 제안해 드립니다.
-            </p>
+            <div class="form-head-row">
+              <div>
+                <h3 style="font-size: 1.25rem; margin-bottom: 6px;">프로젝트 문의하기</h3>
+                <p style="color: var(--ink-muted); font-size: 0.9rem;">
+                  무료 초기 상담을 통해 귀사의 요구사항을 파악하고 최적의 솔루션을 제안해 드립니다.
+                </p>
+              </div>
+              <div class="contact-3d-canvas" id="contact3dCanvas" aria-label="SolGivers 3D Connect Sculpture"></div>
+            </div>
             <form id="contactForm">
               <div class="form-group">
                 <label for="cfName">성함 *</label>
@@ -435,7 +471,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="./script.js?v=12"></script>
-  <script type="module" src="./three-scene.js?v=12"></script>
+  <script src="./script.js?v=13"></script>
+  <script type="module" src="./three-scene.js?v=13"></script>
 </body>
 </html>
