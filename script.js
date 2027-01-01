@@ -136,6 +136,10 @@ function showToast(msg) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Finalized Theme: Anthropic x Apple Warm Ivory + Deep Indigo Accent
+  document.documentElement.setAttribute("data-theme", "anthropic-apple");
+  document.documentElement.setAttribute("data-accent", "indigo");
+
   // Mouse spotlight tracking on bento cards
   document.querySelectorAll(".card").forEach((card) => {
     card.addEventListener("pointermove", (e) => {

@@ -11,5 +11,5 @@
   <!-- Center vertical axis (top -> bottom) -->
   <line x1="50" y1="16" x2="50" y2="84" stroke="#F8FAFC" stroke-width="3.4" stroke-linecap="round"/>
   <!-- Diagonal axis (left-top -> right-bottom) -->
-  <line x1="21" y1="33" x2="79" y2="67" stroke="#38BDF8" stroke-width="3.4" stroke-linecap="round"/>
+  <line x1="21" y1="33" x2="79" y2="67" stroke="#6366F1" stroke-width="3.4" stroke-linecap="round"/>
 </svg>

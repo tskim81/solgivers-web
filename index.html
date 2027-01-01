@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="anthropic-apple" data-accent="indigo">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,7 +11,8 @@
   <meta property="og:url" content="https://www.sgivers.com" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=4" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700&display=swap" />
+  <link rel="stylesheet" href="./styles.css?v=7" />
 </head>
 <body>
   <header class="navbar">
@@ -19,12 +20,12 @@
       <a class="brand" href="#top" aria-label="SOLGIVERS Home">
         <!-- Exact Official SolGivers Hexagon Mark (Original Dark Ink on White) -->
         <svg class="brand-mark" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M21 33 L50 16 L79 33" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M21 67 L50 84 L79 67" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
-          <line x1="21" y1="40.5" x2="21" y2="59.5" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
-          <line x1="79" y1="40.5" x2="79" y2="59.5" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
-          <line x1="50" y1="16" x2="50" y2="84" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
-          <line x1="21" y1="33" x2="79" y2="67" stroke="#2563EB" stroke-width="4.4" stroke-linecap="round"/>
+          <path class="brand-stroke" d="M21 33 L50 16 L79 33" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="brand-stroke" d="M21 67 L50 84 L79 67" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line class="brand-stroke" x1="21" y1="40.5" x2="21" y2="59.5" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
+          <line class="brand-stroke" x1="79" y1="40.5" x2="79" y2="59.5" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
+          <line class="brand-stroke" x1="50" y1="16" x2="50" y2="84" stroke="#0A0D14" stroke-width="4.4" stroke-linecap="round"/>
+          <line class="brand-diag" x1="21" y1="33" x2="79" y2="67" stroke="#4338CA" stroke-width="4.4" stroke-linecap="round"/>
         </svg>
         <div class="brand-text">
           <span class="brand-en">SOLGIVERS</span>
@@ -398,7 +399,7 @@
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="./script.js?v=4"></script>
-  <script type="module" src="./three-scene.js?v=4"></script>
+  <script src="./script.js?v=7"></script>
+  <script type="module" src="./three-scene.js?v=7"></script>
 </body>
 </html>

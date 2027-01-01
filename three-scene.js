@@ -166,11 +166,21 @@ function initHero3D() {
   }
   const pGeo = new THREE.BufferGeometry();
   pGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-  const points = new THREE.Points(
-    pGeo,
-    new THREE.PointsMaterial({ color: 0x2563eb, size: 0.055, transparent: true, opacity: 0.45 })
-  );
+  const pointsMat = new THREE.PointsMaterial({ color: 0x2563eb, size: 0.055, transparent: true, opacity: 0.45 });
+  const points = new THREE.Points(pGeo, pointsMat);
   scene.add(points);
+
+  // Finalized Deep Indigo accent for Anthropic x Apple Warm Ivory theme
+  obsidianSteel.color.setHex(0x1c1917);
+  cobaltAccent.color.setHex(0x4338ca);
+  cobaltAccent.emissive.setHex(0x3730a3);
+  cobaltAccent.emissiveIntensity = 0.22;
+  prismMat.color.setHex(0xf5efe6);
+  prismMat.opacity = 0.58;
+  ring1.material.color.setHex(0xa8a29e);
+  ring2.material.color.setHex(0x6366f1);
+  pointsMat.color.setHex(0x4338ca);
+  coolRim.color.setHex(0x6366f1);
 
   let mx = 0;
   let my = 0;
